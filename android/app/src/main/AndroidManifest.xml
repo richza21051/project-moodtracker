@@ -1,6 +1,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
+<<<<<<< HEAD
         android:label="mood_tracker"
+=======
+        android:label="mental"
+>>>>>>> ca4b00bd0fe131e89747e43040e275cdc00e3e45
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

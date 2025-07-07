@@ -5,7 +5,10 @@ gradle-wrapper.jar
 /gradlew.bat
 /local.properties
 GeneratedPluginRegistrant.java
+<<<<<<< HEAD
 .cxx/
+=======
+>>>>>>> ca4b00bd0fe131e89747e43040e275cdc00e3e45
 
 # Remember to never publicly share your keystore.
 # See https://flutter.dev/to/reference-keystore
